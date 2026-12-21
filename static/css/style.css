@@ -1,0 +1,346 @@
+
+/* =========================
+   1. Global Styling
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   2. Header
+========================= */
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header h3 {
+    color: #cbd5e1;
+    font-weight: normal;
+}
+
+
+/* =========================
+   3. Navigation
+========================= */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+nav a {
+    color: #e2e8f0;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+
+/* =========================
+   4. Search Bar
+========================= */
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.search-container input {
+    width: 300px;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 22px;
+    background: #0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0284c7;
+}
+
+
+/* =========================
+   5. Main Content
+========================= */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(10px);
+}
+
+section h2 {
+    color: #7dd3fc;
+    text-align: center;
+}
+
+
+/* =========================
+   6. Current Weather
+========================= */
+
+.current-weather {
+    text-align: center;
+}
+
+.current-weather h3 {
+    font-size: 28px;
+}
+
+#temperature {
+    font-size: 42px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+#weatherCondition {
+    font-size: 20px;
+    color: #cbd5e1;
+}
+
+#weatherIcon {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+
+/* =========================
+   7. Weather Details
+========================= */
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.weather-details p {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 20px 10px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+/* =========================
+   8. Five-Day Forecast
+========================= */
+
+.forecast-section {
+    text-align: center;
+}
+
+.forecast-card {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 10px;
+    min-width: 150px;
+}
+
+.forecast-card img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.forecast-card p {
+    margin: 5px 0;
+}
+
+
+/* =========================
+   9. Saved Cities
+========================= */
+
+.saved-cities {
+    text-align: center;
+}
+
+.city-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.city-list > div {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* =========================
+   10. Search History
+========================= */
+
+.search-history {
+    text-align: center;
+}
+
+.history-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.history-list > div {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+/* =========================
+   11. About Page
+========================= */
+
+.about-section p {
+    text-align: center;
+    color: #e2e8f0;
+}
+
+.features-section ul {
+    padding-left: 30px;
+}
+
+.features-section li {
+    margin: 10px 0;
+    color: #e2e8f0;
+}
+
+
+/* =========================
+   12. Empty Messages
+========================= */
+
+#emptyMessage {
+    text-align: center;
+    color: #cbd5e1;
+    margin-top: 20px;
+}
+
+
+/* =========================
+   13. Footer
+========================= */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+    color: #cbd5e1;
+    background: rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   14. Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .weather-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .forecast-card {
+        min-width: 120px;
+    }
+
+    main {
+        width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .search-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-container input {
+        width: 100%;
+    }
+
+    .search-container button {
+        width: 100%;
+    }
+
+    .weather-details {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 15px;
+    }
+}
+
+
+
